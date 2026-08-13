@@ -1,0 +1,263 @@
+/* ===============================
+   VARIABLES DE COLOR – MERCADO
+================================ */
+:root {
+    --verde-principal: #2E7D32;
+    --verde-oscuro: #1B5E20;
+    --verde-claro: #4CAF50;
+
+    --amarillo: #F9A825;
+    --amarillo-oscuro: #F57F17;
+
+    --rojo: #D32F2F;
+    --rojo-oscuro: #B71C1C;
+
+    --gris: #757575;
+    --fondo: #F4F6F8;
+    --blanco: #FFFFFF;
+}
+
+/* ===============================
+   ESTILOS GENERALES
+================================ */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--fondo);
+}
+
+h1, h2, h3, h4, h5 {
+    color: var(--verde-oscuro);
+    font-weight: 700;
+}
+
+/* ===============================
+   SIDEBAR (MENÚ LATERAL)
+================================ */
+.sidebar {
+    background: var(--verde-oscuro);
+    min-height: 100vh;
+}
+
+.sidebar-header {
+    background: rgba(0,0,0,0.25);
+}
+
+.sidebar-logo {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    border-radius: 50%;
+    background: white;
+    padding: 6px;
+}
+
+.sidebar .nav-link {
+    color: #fff;
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin: 6px 10px;
+    font-weight: 600;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    background: var(--verde-principal);
+}
+
+/* ===============================
+   TOPBAR (HEADER SUPERIOR)
+================================ */
+.topbar {
+    height: 70px;
+    background: var(--verde-oscuro);
+    color: #fff;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+.topbar-title {
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.user-info {
+    opacity: 0.95;
+    font-size: 14px;
+}
+
+.logout-link {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.logout-link:hover {
+    text-decoration: underline;
+}
+
+/* ===============================
+   CONTENIDO PRINCIPAL
+================================ */
+.main-content {
+    background: var(--fondo);
+    min-height: calc(100vh - 70px);
+}
+
+/* ===============================
+   DASHBOARD – TARJETAS
+================================ */
+.stat-card {
+    border-radius: 14px;
+    color: #fff;
+    padding: 18px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+}
+
+.stat-card-link {
+    text-decoration: none;
+    display: block;
+}
+
+.stat-card small {
+    opacity: 0.9;
+}
+
+.bg-verde {
+    background: var(--verde-principal);
+}
+
+.bg-amarillo {
+    background: var(--amarillo);
+}
+
+.bg-rojo {
+    background: var(--rojo);
+}
+
+.bg-gris {
+    background: var(--gris);
+}
+
+/* ===============================
+   TABLAS
+================================ */
+.table {
+    background-color: var(--blanco);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table thead {
+    background-color: var(--verde-oscuro);
+    color: #ffffff;
+}
+
+.table td, .table th {
+    vertical-align: middle;
+}
+
+/* ===============================
+   BOTONES
+================================ */
+.btn-primary {
+    background-color: var(--verde-principal);
+    border-color: var(--verde-principal);
+}
+
+.btn-primary:hover {
+    background-color: var(--verde-oscuro);
+    border-color: var(--verde-oscuro);
+}
+
+.btn-warning {
+    background-color: var(--amarillo);
+    border-color: var(--amarillo);
+    color: #fff;
+}
+
+.btn-warning:hover {
+    background-color: var(--amarillo-oscuro);
+}
+
+.btn-danger {
+    background-color: var(--rojo);
+    border-color: var(--rojo);
+}
+
+.btn-danger:hover {
+    background-color: var(--rojo-oscuro);
+}
+
+/* ===============================
+   DOCUMENTOS (PDF)
+================================ */
+a.documento-link {
+    font-size: 20px;
+    text-decoration: none;
+}
+
+a.documento-link:hover {
+    opacity: 0.7;
+}
+
+/* ===============================
+   ALERTAS
+================================ */
+.alert-success {
+    border-left: 6px solid var(--verde-principal);
+}
+
+.alert-warning {
+    border-left: 6px solid var(--amarillo);
+}
+
+.alert-danger {
+    border-left: 6px solid var(--rojo);
+}
+/* ===============================
+   CORRECCIÓN HEADER SIDEBAR
+================================ */
+
+/* Mismo color que el menú */
+.sidebar-header {
+    background: var(--verde-oscuro);
+    color: #fff;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+/* Título principal */
+.sidebar-header h5 {
+    color: #ffffff;
+    font-weight: 700;
+}
+
+/* Subtítulo */
+.sidebar-header small {
+    color: rgba(255,255,255,0.9);
+}
+
+/* Evitar que herede verde de h1-h5 global */
+.sidebar-header h5,
+.sidebar-header small {
+    text-align: center;
+}
+
+/* ===============================
+   INTERACCIONES DASHBOARD
+================================ */
+.interactive-map {
+    transition: transform 0.3s ease, filter 0.3s ease;
+    cursor: pointer;
+}
+
+.interactive-map:hover {
+    transform: scale(1.02);
+    filter: brightness(1.05);
+}

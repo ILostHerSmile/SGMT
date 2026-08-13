@@ -1,0 +1,44 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php -v)",
+      "Bash(composer -V)",
+      "Bash(mysql --version)",
+      "Read(//d/Xampp/mysql/bin//**)",
+      "Bash(powershell -Command \"Get-Process mysqld -ErrorAction SilentlyContinue\")",
+      "Bash(powershell -Command \"Test-NetConnection -ComputerName 127.0.0.1 -Port 3306 -InformationLevel Quiet\")",
+      "Bash(ls \"/d/Xampp/\" 2>&1 | grep -i -E \"control|start|mysql\"; echo \"---\"; ls \"/d/Xampp/mysql_start.bat\" 2>&1)",
+      "Read(//d/Xampp//**)",
+      "Read(//d/Xampp/**)",
+      "PowerShell(Start-Process -FilePath \"D:\\\\Xampp\\\\mysql_start.bat\" -WindowStyle Hidden)",
+      "PowerShell(Test-NetConnection -ComputerName 127.0.0.1 -Port 3306 -InformationLevel Quiet)",
+      "Bash(npm install *)",
+      "Bash(php artisan *)",
+      "Bash(php artisan serve > /tmp/artisan_serve.log 2>&1 & *)",
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"HTTP status: %{http_code}\\\\n\" http://127.0.0.1:8000/)",
+      "PowerShell(Get-NetTCPConnection -LocalPort 8000,5173,3306 -State Listen -ErrorAction SilentlyContinue | Select-Object LocalPort, OwningProcess | ForEach-Object { $_.OwningProcess } | Sort-Object -Unique | ForEach-Object { $p = Get-Process -Id $_ -ErrorAction SilentlyContinue; if \\($p\\) { \"$\\($p.Id\\) $\\($p.ProcessName\\)\" } })",
+      "PowerShell(Stop-Process -Id 4604,10152,20852 -Force -Confirm:$false -ErrorAction SilentlyContinue)",
+      "PowerShell(Get-NetTCPConnection -LocalPort 8000,5173,3306 -State Listen -ErrorAction SilentlyContinue)",
+      "PowerShell(php -v)",
+      "PowerShell(php artisan --version)",
+      "Bash(nohup php artisan serve)",
+      "Bash(echo \"PID: $!\")",
+      "Bash(nohup npm run dev > /tmp/vite_dev.log 2>&1 & echo \"PID: $!\")",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code}\\\\n\" http://127.0.0.1:8000 --max-time 5)",
+      "Bash(grep -i \"\\\\.exe$\")",
+      "Bash(ls /d/Xampp/mysql/bin/mysqld*)",
+      "Read(//d/Xampp/mysql/bin/**)",
+      "Bash(nohup /d/Xampp/mysql/bin/mysqld.exe --defaults-file=/d/Xampp/mysql/bin/my.ini)",
+      "Bash(/d/Xampp/mysql/bin/mysql.exe -u root -e \"SELECT 1;\")",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code}\\\\n\" http://127.0.0.1:8000)",
+      "Bash(curl -s http://127.0.0.1:8000)",
+      "Bash(/d/Xampp/mysql/bin/mysql.exe -u root -D mercado_abastos -e \"SHOW TABLES;\")",
+      "Bash(/d/Xampp/mysql/bin/mysql.exe -u root -D mercado_abastos -e \"SELECT id, name, email, role FROM users;\")",
+      "Bash(kill 1189 1177 1222)"
+    ],
+    "additionalDirectories": [
+      "\\tmp"
+    ]
+  }
+}
